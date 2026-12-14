@@ -3,6 +3,8 @@
 Local web app to browse Steam/Proton save prefixes across drives and back up
 chosen folders into `SaveSteam/<game>/<timestamp>/`.
 
+![SaveSteam settings](docs/reglages.png)
+
 Built for Bazzite/SteamOS-style setups, where game saves end up buried in
 `steamapps/compatdata/<appid>/pfx/drive_c/users/steamuser/...` and the numeric
 appid tells you nothing about which game it belongs to. SaveSteam resolves
